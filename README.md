@@ -26,7 +26,7 @@ This project is a website designed to showcase a collection of wristwatches. The
 
 3. **Dynamic Content:**
 
-   - Thanks to the use of React, the site downloads information about the watch dynamically, which allows you to maintain high speed without rebooting the page.
+   - Thanks to the use of `React`, the site downloads information about the watch dynamically, which allows you to maintain high speed without rebooting the page.
 
 ![catalog](./src/img/readme/catalog.png)
 
@@ -74,21 +74,19 @@ This project is a website designed to showcase a collection of wristwatches. The
 
 1. **Programming languages:**
 
-   - **JavaScript**
+   - `JavaScript`
 
 2. **Frameworks and Libraries:**
 
-   - **React**
+   - `React`
 
 3. **Other technologies:**
 
-   - **Git**
+   - `Git`
 
 4. **Adaptability:**
-   - **CSS Media Queries**
-   - **Flexbox**
+   - `CSS Media Queries`
+   - `Flexbox`
 ---
 
 This site allows users to comfortably get acquainted with various models of wristwatches, filter them according to the necessary criteria and receive all the necessary information without unnecessary steps. Thanks to the adaptive design, the site is optimized for any device, which guarantees ease of use on smartphones, tablets and desktops.
-
-
