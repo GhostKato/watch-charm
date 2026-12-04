@@ -1,14 +1,14 @@
 # Individual project: watch charm
 
-### Description:
+## Description:
 
 This project is a website designed to showcase a collection of wristwatches. The site aims to provide users with detailed information about each watch model, including images, features, prices and availability. Using modern technologies, the site provides a convenient and enjoyable user experience, as well as adaptability for various devices.
 
 ![header-hero](./src/img/readme/header-hero.png)
 
----
 
-### Features:
+
+## Features:
 
 1. **Interface:**
 
@@ -36,9 +36,9 @@ This project is a website designed to showcase a collection of wristwatches. The
 
 ![your-story](./src/img/readme/your-story.png)
 
----
 
-### Stages of implementation:
+
+## Stages of implementation:
 
 1. **Interface design:**
 
@@ -58,9 +58,9 @@ This project is a website designed to showcase a collection of wristwatches. The
 
 ![contact-us](./src/img/readme/contact-us.png)
 
----
 
-### Advantages of using:
+
+## Advantages of using:
 
 - Easy access to complete information about the watch model.
 - Quick access to details and prices without having to browse through numerous pages.
@@ -68,9 +68,9 @@ This project is a website designed to showcase a collection of wristwatches. The
 
 ![footer](./src/img/readme/footer.png)
 
----
 
-### Technologies used:
+
+## Technologies used:
 
 1. **Programming languages:**
 
